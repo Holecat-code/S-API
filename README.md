@@ -10,8 +10,9 @@ Part 1:
 What S-API?
 -
 
-S-API(or SAPI)v2 its easy protocol for your engineer projects
-it see this text:
+S-API(or SAPI)v2 its easy protocol for your projects
+
+Example:
 
 1 c RED b 70
 
