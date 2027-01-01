@@ -1,7 +1,7 @@
 [28.12.26]
 
 Type: Its NOT module for Python or Any, its code-template,
-and full idea realization for your projects
+and full idea.
 -
 Part 1:
 What is it S-API?
